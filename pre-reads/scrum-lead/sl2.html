@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit SL2 - Backlog, Stories, and Estimation | Scrum Lead Academy</title>
+<link rel="stylesheet" href="unit.css">
+</head>
+<body>
+
+<header class="unit-hero">
+  <span class="track-label">Scrum Lead Academy</span>
+  <h1>Unit SL2 - Backlog, Stories, and Estimation</h1>
+</header>
+<nav class="crumb"><a href="../../scrum-lead.html">Scrum Lead Academy</a> / Unit SL2 &middot; <a href="glossary.html">Glossary</a></nav>
+
+<main>
+
+<h2>Start with a story that will not fit</h2>
+<div class="callout">
+<p>Refinement. The Product Owner reads out: "As a customer, I want to
+manage my account online so that I don't have to call the service
+center." The team estimates it at 40 points. Average velocity is 30.</p>
+<p style="margin-bottom:0;">Someone suggests: "Let's split it into
+front-end, back-end, and testing stories." That sounds tidy - and it is
+the most common splitting mistake in agile teams.</p>
+</div>
+
+<h2>The principle</h2>
+<div class="principle">
+<strong>A good story is a thin, vertical slice of value that a user could
+notice - small enough to finish in a sprint, whole enough to be worth
+finishing.</strong>
+<ul>
+<li><strong>INVEST</strong> is the quality check: Independent, Negotiable,
+Valuable, Estimable, Small, Testable.</li>
+<li><strong>Split vertically, not horizontally.</strong> "Front-end /
+back-end / testing" produces three stories, none of which delivers value
+alone, and "testing" ends up last and squeezed. Split by user-visible
+behavior instead.</li>
+<li><strong>Acceptance criteria</strong> make "done" for this story
+testable, often as Given / When / Then.</li>
+</ul>
+</div>
+
+<h2>Splitting patterns that work</h2>
+<table>
+<tr><th>Pattern</th><th>Applied to "manage my account online"</th></tr>
+<tr><td>Workflow steps</td><td>View profile; then edit contact details;
+then change password</td></tr>
+<tr><td>Simple first, variations later</td><td>Update email address first;
+add phone and mailing address later</td></tr>
+<tr><td>Happy path, then exceptions</td><td>Successful update first;
+validation errors and lockouts next</td></tr>
+<tr><td>Data / channel subset</td><td>Web first, mobile later</td></tr>
+<tr><td>Spike to reduce uncertainty</td><td>Timeboxed investigation of the
+identity-verification integration, then the real story</td></tr>
+</table>
+
+<h2>Definition of Ready vs. Definition of Done</h2>
+<ul>
+<li><strong>Definition of Done</strong> is a commitment: the quality bar
+every increment must meet (tested, reviewed, integrated, documented as
+agreed). Work that does not meet it is not done, and does not get shown as
+done.</li>
+<li><strong>Definition of Ready</strong> is an optional team aid: "enough
+is understood to start." Used rigidly, it becomes a stage gate that pushes
+collaboration back into hand-offs. Keep it light.</li>
+</ul>
+
+<h2>Estimation and capacity</h2>
+<p>Story points are a <em>relative</em> estimate of size - effort,
+complexity, and uncertainty compared to other stories - used by the team to
+forecast how much it can take on. Planning uses <strong>capacity</strong>
+(who is actually available this sprint) alongside historical velocity.
+Points are not hours, and they are not comparable across teams. The moment
+points become a productivity target, teams inflate them and the forecasting
+value disappears.</p>
+<div class="verify"><strong>[Verify]</strong> SAFe describes a
+"normalized" starting-point convention so ARTs can plan with roughly
+comparable points at first. Check the current guidance on the official
+framework site; teams still should not be compared on velocity.</div>
+
+<h2>The Scrum Lead's role in refinement</h2>
+<p>The Product Owner owns what is in the backlog and its order. The
+Developers own sizing and how. You own the <em>quality of the
+conversation</em>: making sure refinement happens regularly, the right
+people are present, questions get asked early, and stories leave
+refinement smaller and clearer than they arrived. You do not write the
+stories for the team.</p>
+
+<div class="selfcheck">
+<h2>Self-check</h2>
+<blockquote>Take the 40-point "manage my account online" story (or a real
+oversized story from your own work). Split it into at least three
+stories that each deliver user-visible value. For one of them, write two
+acceptance criteria. Then explain why your split is better than
+"front-end / back-end / testing."</blockquote>
+<p style="margin-bottom:0;">Bring the actual story text to Chiron, not a
+description of what you would write.</p>
+</div>
+
+<div class="nav-buttons">
+  <a href="sl1.html">&larr; Unit SL1</a>
+  <a href="sl3.html">Unit SL3 &rarr;</a>
+</div>
+
+</main>
+<footer>Scrum Lead Academy. Independent course; not affiliated with or endorsed by Scaled Agile, Inc. or PMI.</footer>
+</body>
+</html>
