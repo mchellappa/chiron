@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit SL4 - Flow, Metrics, and Predictability | Scrum Lead Academy</title>
+<link rel="stylesheet" href="unit.css">
+</head>
+<body>
+
+<header class="unit-hero">
+  <span class="track-label">Scrum Lead Academy</span>
+  <h1>Unit SL4 - Flow, Metrics, and Predictability</h1>
+</header>
+<nav class="crumb"><a href="../../scrum-lead.html">Scrum Lead Academy</a> / Unit SL4 &middot; <a href="glossary.html">Glossary</a></nav>
+
+<main>
+
+<h2>Start with a dashboard request</h2>
+<div class="callout">
+<p style="margin-bottom:0;">A senior leader asks for a dashboard ranking
+all eight teams on the train by velocity, "so we can see who is
+performing and share best practices." Team A averages 62 points; Team B
+averages 24. Two quarters later, every team's velocity has gone up 40%,
+and the train is delivering no more than before.</p>
+</div>
+
+<h2>The principle</h2>
+<div class="principle">
+<strong>A metric is a question the team asks of its own system, not a
+score handed to it. The moment a measure becomes a target, people
+optimize the number instead of the outcome (Goodhart's law).</strong>
+<ul>
+<li>Velocity is a team's private forecasting tool. Points are relative to
+each team, so comparing them across teams measures estimation habits, not
+performance.</li>
+<li>Prefer measures of <strong>flow</strong> and <strong>outcomes</strong>:
+how smoothly and predictably value moves through the system, and whether
+it achieved what the business wanted.</li>
+</ul>
+</div>
+
+<h2>Flow metrics</h2>
+<table>
+<tr><th>Metric</th><th>Question it answers</th></tr>
+<tr><td>Flow distribution</td><td>What mix of work are we doing (features,
+defects, risks, enablers/tech debt)?</td></tr>
+<tr><td>Flow velocity</td><td>How many items do we complete per period?
+(Count, not points.)</td></tr>
+<tr><td>Flow time</td><td>How long does an item take from start to
+done?</td></tr>
+<tr><td>Flow load</td><td>How much work is in progress right now?</td></tr>
+<tr><td>Flow efficiency</td><td>What share of flow time is active work vs.
+waiting?</td></tr>
+<tr><td>Flow predictability</td><td>Did we deliver what we planned?</td></tr>
+</table>
+<div class="verify"><strong>[Verify]</strong> These six are the flow
+metrics described in SAFe 6.0. Definitions and recommended targets change
+between versions; check the official framework site.</div>
+
+<h2>WIP limits and team Kanban</h2>
+<p>The single most reliable way to reduce flow time is to <strong>start
+less and finish more</strong>. Little's Law gives the intuition: average
+flow time grows with work in progress when throughput stays the same. A
+WIP limit on a board column is a deliberate constraint that makes
+bottlenecks visible ("we cannot pull more into Test - so who can help
+finish what is there?"). Team Kanban makes this explicit; Scrum teams
+benefit from the same discipline within a sprint.</p>
+
+<h2>PI predictability</h2>
+<p>At the end of a PI, Business Owners score the <em>actual</em> business
+value delivered for each team PI objective. Predictability compares actual
+to planned business value. Commonly cited guidance treats roughly
+80-100% as a healthy, predictable range: lower means plans are not
+reliable; consistently far above can mean the team is sandbagging.</p>
+<div class="verify"><strong>[Verify]</strong> In SAFe guidance, planned
+business value counts committed objectives only, while actual business
+value may include uncommitted objectives that were delivered - so the
+percentage can exceed 100%. Confirm the current calculation on the
+official site.</div>
+
+<h2>Worked example</h2>
+<div class="example">
+<p>Responding to the velocity league table:</p>
+<ol>
+<li><strong>Find the need.</strong> "What decision would you make from this
+ranking?" Usually: "Where should I invest help, and are we going to
+deliver?"</li>
+<li><strong>Explain the trap briefly and concretely.</strong> Show that
+Team A and Team B size the same story differently - the 62 vs. 24 gap is
+a units difference, not a performance difference.</li>
+<li><strong>Offer better questions.</strong> PI predictability per team
+(are plans reliable?), flow time trend (getting faster?), flow
+distribution (too much unplanned work?).</li>
+<li><strong>Keep velocity where it belongs:</strong> inside each team's
+planning.</li>
+</ol>
+</div>
+
+<div class="selfcheck">
+<h2>Self-check</h2>
+<blockquote>The leader comes back: "Fine, no velocity ranking - but I
+still need ONE number per team for my monthly review." What do you
+propose, why that metric, and what is one way your chosen metric could be
+gamed - and how would you guard against it?</blockquote>
+<p style="margin-bottom:0;">There is no perfect answer. Chiron is looking
+for your reasoning about trade-offs, including the gaming risk of your
+own choice.</p>
+</div>
+
+<div class="nav-buttons">
+  <a href="sl3.html">&larr; Unit SL3</a>
+  <a href="sl5.html">Unit SL5 &rarr;</a>
+</div>
+
+</main>
+<footer>Scrum Lead Academy. Independent course; not affiliated with or endorsed by Scaled Agile, Inc. or PMI.</footer>
+</body>
+</html>

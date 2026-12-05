@@ -175,14 +175,21 @@ bash install-chiron.sh</div>
   </div>
 </div>
 
-<p>By default this creates a folder at <code>~/fde-dojo</code> (or
-<code>$HOME\fde-dojo</code> on Windows) containing an
-<code>AGENTS.md</code> file - OpenCode automatically loads this as local
-instructions whenever you run it from inside that folder. This is
+<p>By default this installs the FDE Dojo into a folder at
+<code>~/fde-dojo</code> (or <code>$HOME\fde-dojo</code> on Windows),
+containing an <code>AGENTS.md</code> file, the course charter, and the
+grading rubrics. OpenCode automatically loads <code>AGENTS.md</code> as
+local instructions whenever you run it from inside that folder. This is
 deliberately project-scoped: it does <strong>not</strong> touch or
 overwrite any global OpenCode configuration you already have.</p>
 
 <div class="warn">
+<strong>Taking more than one course?</strong> Each course installs into its
+own folder, so they never clash. Install the Scrum Lead Academy with
+<code>bash install-chiron.sh --course scrum-lead</code> (macOS/Linux) or
+<code>.\install-chiron.ps1 -Course scrum-lead</code> (Windows) - it goes
+to <code>~/scrum-lead</code>. Switch courses by starting OpenCode from the
+other folder.<br><br>
 Want a different install location? Pass it as an argument:
 <code>bash install-chiron.sh /path/you/want</code> (macOS/Linux) or
 <code>.\install-chiron.ps1 -TargetDir "C:\path\you\want"</code> (Windows).
@@ -225,7 +232,7 @@ test message.</li>
 <h3 style="margin-top:0;">Azure AI Foundry endpoint (if your organization provides one)</h3>
 <ol class="numbered">
 <li>Get the Foundry project endpoint URL and a deployed model name from
-your program admin (e.g. the squad's existing Foundry deployment).</li>
+your program admin.</li>
 <li>Get an API key or confirm you have RBAC access (e.g.
 <code>Cognitive Services OpenAI User</code>) for that project.</li>
 <li>Configure OpenCode to point at that endpoint instead of Copilot - see
@@ -288,6 +295,6 @@ getting the environment right matters before the curriculum starts.</p>
 </div>
 
 </main>
-<footer>FDE Dojo. Tracking: CRTTIN-8244.</footer>
+<footer>FDE Dojo.</footer>
 </body>
 </html>
