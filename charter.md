@@ -1,6 +1,5 @@
 # FDE Dojo - Program Charter
 
-Tracking story: CRTTIN-8244 (Feat CRTTIN-6485, O6 Agentic-SDLC Foundation)
 Run by: Chiron ("the Professor")
 Repo: https://github.com/mchellappa/chiron
 Status: Draft v1
@@ -13,7 +12,7 @@ end-to-end (requirements -> design -> build -> test -> deploy) by working
 *inside* the real pipeline mechanics (ticket state, branch/PR flow, agent
 hand-offs), not just waiting for work to be handed to them.
 
-This program is written to be **portable across segments/companies**. It has
+This program is written to be **portable across organizations**. It has
 no hard dependency on any single company's internal knowledge base. The
 reference toolchain is JIRA + GitHub because that is widely used, but every
 unit calls out the underlying pattern so it transfers even where the tools
@@ -27,13 +26,13 @@ differ.
    scenario exercise, not a quiz of facts.
 3. **Self-graded.** The agent grades the learner's exercise output against a
    rubric (see `rubrics/`), logs the score and the gaps, and decides
-   advance / repeat. A human (today: Muthu, later: segment lead) can review
+   advance / repeat. A human (the program lead) can review
    the self-grade logs at any time but does not have to be in the loop for
    the learner to progress.
 4. **Concrete before abstract.** Every pattern is taught through a worked
    example before the general principle is named.
-5. **Extension points, not hardcoding.** Domain-specific content (e.g. a
-   Retirements module, or a different company's tech landscape) plugs in as
+5. **Extension points, not hardcoding.** Domain-specific content (e.g. an
+   industry module, or a specific company's tech landscape) plugs in as
    an *additional* unit or case-study pack - the core units never assume it.
 
 ## Audience
@@ -160,10 +159,8 @@ and teaches how to operate inside one.
   if the learner wants deeper feedback.
 
 ### Future extension (not yet built)
-- **Retirements domain module** - to be added later as a plug-in case-study
-  unit once the core program is validated with a cohort.
-- Additional domain modules for other company segments, same plug-in
-  pattern.
+- **Domain modules** (industry- or organization-specific case studies) -
+  added as plug-in packs once the core program is validated with a cohort.
 
 ## Toolkit (what Chiron can and cannot do in this program)
 
@@ -177,9 +174,7 @@ and teaches how to operate inside one.
 
 ## Open items
 
-- Finalize rubric format (see `rubrics/` - to be drafted per unit).
 - Decide hosting model if this moves beyond a single laptop (local OpenCode
-  per learner vs. centrally hosted agent) - tracked as a follow-up decision
-  under CRTTIN-8244.
+  per learner vs. centrally hosted agent).
 - Confirm GitHub Copilot (or alternate model provider) licensing for
   learners before first cohort runs.
